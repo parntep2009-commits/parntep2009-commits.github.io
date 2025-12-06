@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap');
+
+
+
+.container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: row;
+}
+
+.pink {
+    text-shadow:
+    0 0 5px pink,
+    0 0 10px pink,
+    0 0 20px pink,
+    0 0 40px pink,
+    0 0 80px pink,
+    0 0 90px pink,
+    0 0 100px pink,
+    0 0 150px pink;
+}
+
+.neon2 {
+    font-family: 'Playwrite NO';
+    color: white;
+    text-align: left;
+}
+
+.neon {
+    font-family: 'Playwrite NO';
+    color: white;
+    text-align: center;
+}
+
+.Background-Video{
+    position:absolute;
+    right: 0;
+    top: 0;
+    z-index: -1;
+    width: 100%;
+    height: auto;
+}
+
+.box1 {
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 30px;
+}
+
+.box2 {
+    background-color: blue;
+    width:200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 30px;
+}
+
+.box3 {
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 30px;
+}
+

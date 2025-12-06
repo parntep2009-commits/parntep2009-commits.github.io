@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap');
+
+.body1 {
+    background-color: black;
+    justify-content: space-evenly;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100px;
+
+}
+.neon2 {
+    font-family: 'Playwrite NO';
+    color: white;
+    text-align: left;
+}
+
+.neon {
+    font-family: 'Playwrite NO';
+    color: white;
+    text-align: center;
+}
+
+.blue {
+    text-shadow:
+    0 0 5px blue,
+    0 0 10px blue,
+    0 0 20px blue,
+    0 0 40px blue,
+    0 0 80px blue,
+    0 0 90px blue,
+    0 0 100px blue,
+    0 0 150px blue;
+}
+
+
+.red {
+    text-shadow:
+    0 0 5px red,
+    0 0 10px red,
+    0 0 20px red,
+    0 0 40px red,
+    0 0 80px red,
+    0 0 90px red,
+    0 0 100px red,
+    0 0 150px red;
+}
+.rainbow {
+    text-shadow:
+    0 0 5px red,
+    0 0 10px orangered,
+    0 0 20px yellow,
+    0 0 40px greenyellow,
+    0 0 80px green,
+    0 0 90px cyan,
+    0 0 100px blue,
+    0 0 150px blueviolet;
+}
+.pink {
+    text-shadow:
+    0 0 5px pink,
+    0 0 10px pink,
+    0 0 20px pink,
+    0 0 40px pink,
+    0 0 80px pink,
+    0 0 90px pink,
+    0 0 100px pink,
+    0 0 150px pink;
+}
+
+.content a{
+    font-size: 30px;
+    color: #fff;
+    text-decoration: none;
+    border: 2px solid #fff;
+    justify-items: center;
+    margin: 10px;
+    padding: 5px 20px;
+    border-radius: 70px;
+
+}
+.Background-Video{
+    position:absolute;
+    right: 0;
+    top: 0;
+    z-index: -1;
+    width: 100%;
+    height: auto;
+}
+
+.box{
+    background-color: rgb(0, 0, 0);
+    width: 50%;
+    height: 100%;
+    border: 4px white;
+    border-radius: 30px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.box2{
+    background-color: rgb(0, 0, 0);
+    width: 50%;
+    height: 100%;
+    border: 4px white;
+    border-radius: 30px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.bigbox{
+    background-color: black;
+    width: 100%;
+    height: auto;
+    border: 4px white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.nbox {
+    background-color: rgb(0, 0, 0);
+    width: 25%;
+    height: auto;
+    margin: 20px;
+    align-items: flex-start;
+
+    
+}
+
+.nbox1 {
+    background-color: rgb(0, 0, 0);
+    width: 50%;
+    height: auto;
+    margin: 20px;
+    align-items: flex-end;
+    
+}
+
